@@ -1,3 +1,7 @@
+# General
+## I don't use Maven or Gradle, how can I use the library?
+Just download the latest [android-remote-notifications-1.1.0-all.jar](https://github.com/kaiwinter/android-remote-notifications/releases/download/v1.1.0/android-remote-notifications-1.1.0-all.jar). It contains all necessary dependencies.
+
 # Gradle
 ## Problem
 You get the following error message when calling gradle:
